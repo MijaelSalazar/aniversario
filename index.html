@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aniversario - Colegio Antenor Orrego Espinoza</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #dbe9ff, #ffdce0); /* Azul y rojo pastel */
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .encabezado {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      gap: 15px;
+      overflow: hidden;
+    }
+
+    .logo {
+      width: 120px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    .banner-texto {
+      position: absolute;
+      top: 70px;
+      left: 50%;
+      transform: translateX(-50%);
+      overflow: hidden;
+      height: 40px;
+      width: 60%;
+      text-align: center;
+    }
+
+    .banner-texto span {
+      position: absolute;
+      white-space: nowrap;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #1d3557; /* Azul oscuro pastel */
+      background-color: #eaf4ff; /* Azul pastel claro */
+      padding: 8px 16px;
+      border-radius: 10px;
+      animation: deslizar 16s linear infinite;
+    }
+
+    @keyframes deslizar {
+      0% { left: -100%; }
+      100% { left: 100%; }
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 100px auto 40px auto;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.6em;
+      color: #e63946; /* Rojo pastel fuerte */
+    }
+
+    .mensaje {
+      font-size: 1.2em;
+      margin: 20px 0;
+      color: #555;
+      line-height: 1.6em;
+    }
+
+    .galeria, .videos, .fechas {
+      margin-top: 30px;
+    }
+
+    .imagenes {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .imagenes img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    video {
+      width: 90%;
+      max-width: 600px;
+      margin-top: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="encabezado">
+    <img src="logo.png" alt="Logo CODI" class="logo" />
+
+    <div class="banner-texto">
+      <span>Celebramos nuestra historia y tradición educativa</span>
+    </div>
+
+    <img src="Aoe.png" alt="Logo Colegio" class="logo" />
+  </div>
+
+  <div class="container">
+    <h1>🎉 Aniversario del Colegio Antenor Orrego Espinoza 🎓</h1>
+    <p class="mensaje">
+      Nuestro querido colegio Antenor Orrego Espinoza se ha caracterizado a lo largo de los años
+      por brindar una formación integral, basada en valores, disciplina y excelencia académica.
+      En este nuevo aniversario, celebramos con orgullo la historia de nuestra institución y
+      el esfuerzo de toda la comunidad educativa.
+    </p>
+
+
+    <div class="galeria">
+      <h2>CONOCENOS MÁS A FONDO</h2>
+      <div class="imagenes">
+        <img src="imagen 1.jpg" alt="Colegio Vista 1">
+        <img src="imagen 2.jpg" alt="Colegio Vista 2">
+        <img src="imagen 3.jpg" alt="Colegio Vista 3">
+        <img src="imagen 4.jpg" alt="Colegio Vista 4">
+      </div>
+    </div>
+
+    <div class="videos">
+      <h2>NUESTRO COLEGIO</h2>
+      <video controls>
+        <source src="aniversario.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="mensaje">
+      <h2>¡TE INVITAMOS!</h2>
+      <p>
+        Invitamos cordialmente a toda la comunidad educativa, padres de familia, exalumnos y amigos
+        a participar en la gran celebración de nuestro aniversario el día 
+        <strong>29 de agosto</strong>.  
+        ¡Acompáñanos en este día especial lleno de recuerdos, actividades y unión escolar!
+      </p>
+    </div>
+  </div>
+</body>
+</html>
